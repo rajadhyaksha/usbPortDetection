@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB Detection</string>
+    <string name="usb_attached">USB Device Attached</string>
+    <string name="usb_detached">USB Device Detached</string>
+    <string name="no_usb_devices">No USB devices connected</string>
+    
+    <color name="ic_launcher_background">#3DDC84</color>
+</resources>

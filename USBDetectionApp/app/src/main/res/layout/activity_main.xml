@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+
+    <Button
+        android:id="@+id/btnCheckPorts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Device Ports"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:color/holo_blue_bright"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnSendCommand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send Command to Device"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp"
+        android:background="@android:color/holo_green_light"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:id="@+id/tvDeviceInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Device Information will appear here"
+        android:textSize="14sp"
+        android:textAlignment="center"
+        android:padding="12dp"
+        android:background="@android:color/darker_gray"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="20dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvPortStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Port Status: No ports available"
+        android:textSize="14sp"
+        android:textAlignment="center"
+        android:padding="12dp"
+        android:background="@android:color/holo_orange_dark"
+        android:textColor="@android:color/white"
+        android:maxLines="10"
+        android:scrollbars="vertical" />
+
+</LinearLayout>
