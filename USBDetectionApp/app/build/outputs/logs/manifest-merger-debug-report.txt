@@ -1,0 +1,310 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:2:1-37:12
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:2:1-37:12
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:2:1-37:12
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:2:1-37:12
+MERGED from [com.google.android.material:material:1.10.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6acec092cc653e34676ce455eae5b61f/transformed/material-1.10.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/18635bf40db815413205a38e8a73f34f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a6c35266896f2ea0a05f7fdc28d34949/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/3580a7a86416f0c987c68a95cd38672e/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/0c24fbcac79485ba2ba041aceec7fe06/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/cf53f0272ef3e452301c79c3462299fb/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/d9020ca00397be5319e40497732f2716/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b9b237c65d148162dba5f518ac7d9336/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2bf6ec78eb12d6e4d1c4fe660a5f72a6/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f471d96919ee831700aaa7793cb88db9/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a0b59593001da7f2cbb8314c1e949cdd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/44c1752f14d0532a668a314e4ca69cae/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/109750b43eadf1884097820777268d11/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b98e0dd69eca7289f5dbf5db90451d4d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/1979e4472e7184cbcc9247a33cc295fc/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ed2c2b1172657de303c6424b20d7db79/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f50db468e75a483a8e1aeaae39f1ddbf/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/0cf4e4dfa7a905aba102e878edada2b1/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/44a1313f6a65366fd9f905171e2332a1/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/eef1455e8e30c23f2659bc96e37acf8b/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/63403f23b76b93551d7a499f12ad436f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c002c5648c9ace7ca1514926c88c7821/transformed/lifecycle-livedata-core-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/7adb223b16665c2d1f2ef91b2e4ea89a/transformed/lifecycle-livedata-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ca29ab9e667148028980924c8bb658ca/transformed/lifecycle-viewmodel-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/e481016fd6f26b505164ced999369018/transformed/lifecycle-runtime-2.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/4babeda7a7380497cfc6cb13b90e9664/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a80e1e66913b6222963e0fd0b7173b24/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/8612de94980c58cfb9c197fb4da5d605/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/e76478bf70112012d4563170db171db4/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/05fdd7320b689b0f588cc353d67746f9/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a525d8d8fcd3bc1d19680789526cfec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/58224127ae9760f8e1f5fb405cd47539/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b256fdd9a0f4d0e56cb7b72d09215aa8/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6ddafb5c69de620b67d5eb591676119f/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ee0e7e1352621777a0973a40baf7c500/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c4c056daa125f42ad9379b9139bf5ff4/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.usb.host
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:4:5-6:36
+	android:required
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:6:9-33
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:5:9-49
+uses-permission#android.permission.USB_PERMISSION
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:7:5-73
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:7:22-70
+application
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:10:5-36:19
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:10:5-36:19
+MERGED from [com.google.android.material:material:1.10.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6acec092cc653e34676ce455eae5b61f/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.10.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6acec092cc653e34676ce455eae5b61f/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/18635bf40db815413205a38e8a73f34f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/18635bf40db815413205a38e8a73f34f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a525d8d8fcd3bc1d19680789526cfec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a525d8d8fcd3bc1d19680789526cfec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:13:9-41
+	android:icon
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:12:9-45
+	android:allowBackup
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:14:9-40
+activity#com.example.usbdetection.MainActivity
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:16:9-35:20
+	android:exported
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:18:13-36
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:17:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:21:27-74
+intent-filter#action:name:android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:24:13-26:29
+action#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:25:17-90
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:25:25-87
+intent-filter#action:name:android.hardware.usb.action.USB_DEVICE_DETACHED
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:28:13-30:29
+action#android.hardware.usb.action.USB_DEVICE_DETACHED
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:29:17-90
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:29:25-87
+meta-data#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:32:13-34:57
+	android:resource
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:34:17-54
+	android:name
+		ADDED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml:33:17-79
+uses-sdk
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.10.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6acec092cc653e34676ce455eae5b61f/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6acec092cc653e34676ce455eae5b61f/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/18635bf40db815413205a38e8a73f34f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/18635bf40db815413205a38e8a73f34f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a6c35266896f2ea0a05f7fdc28d34949/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a6c35266896f2ea0a05f7fdc28d34949/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/3580a7a86416f0c987c68a95cd38672e/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/3580a7a86416f0c987c68a95cd38672e/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/0c24fbcac79485ba2ba041aceec7fe06/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/0c24fbcac79485ba2ba041aceec7fe06/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/cf53f0272ef3e452301c79c3462299fb/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/cf53f0272ef3e452301c79c3462299fb/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/d9020ca00397be5319e40497732f2716/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/d9020ca00397be5319e40497732f2716/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b9b237c65d148162dba5f518ac7d9336/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b9b237c65d148162dba5f518ac7d9336/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2bf6ec78eb12d6e4d1c4fe660a5f72a6/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2bf6ec78eb12d6e4d1c4fe660a5f72a6/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f471d96919ee831700aaa7793cb88db9/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f471d96919ee831700aaa7793cb88db9/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a0b59593001da7f2cbb8314c1e949cdd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a0b59593001da7f2cbb8314c1e949cdd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/44c1752f14d0532a668a314e4ca69cae/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/44c1752f14d0532a668a314e4ca69cae/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/109750b43eadf1884097820777268d11/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/109750b43eadf1884097820777268d11/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b98e0dd69eca7289f5dbf5db90451d4d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b98e0dd69eca7289f5dbf5db90451d4d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/1979e4472e7184cbcc9247a33cc295fc/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/1979e4472e7184cbcc9247a33cc295fc/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ed2c2b1172657de303c6424b20d7db79/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ed2c2b1172657de303c6424b20d7db79/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f50db468e75a483a8e1aeaae39f1ddbf/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f50db468e75a483a8e1aeaae39f1ddbf/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/0cf4e4dfa7a905aba102e878edada2b1/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/0cf4e4dfa7a905aba102e878edada2b1/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/44a1313f6a65366fd9f905171e2332a1/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/44a1313f6a65366fd9f905171e2332a1/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/eef1455e8e30c23f2659bc96e37acf8b/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/eef1455e8e30c23f2659bc96e37acf8b/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/63403f23b76b93551d7a499f12ad436f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/63403f23b76b93551d7a499f12ad436f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c002c5648c9ace7ca1514926c88c7821/transformed/lifecycle-livedata-core-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c002c5648c9ace7ca1514926c88c7821/transformed/lifecycle-livedata-core-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/7adb223b16665c2d1f2ef91b2e4ea89a/transformed/lifecycle-livedata-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/7adb223b16665c2d1f2ef91b2e4ea89a/transformed/lifecycle-livedata-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ca29ab9e667148028980924c8bb658ca/transformed/lifecycle-viewmodel-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ca29ab9e667148028980924c8bb658ca/transformed/lifecycle-viewmodel-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/e481016fd6f26b505164ced999369018/transformed/lifecycle-runtime-2.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/e481016fd6f26b505164ced999369018/transformed/lifecycle-runtime-2.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/4babeda7a7380497cfc6cb13b90e9664/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/4babeda7a7380497cfc6cb13b90e9664/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a80e1e66913b6222963e0fd0b7173b24/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a80e1e66913b6222963e0fd0b7173b24/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/8612de94980c58cfb9c197fb4da5d605/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/8612de94980c58cfb9c197fb4da5d605/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/e76478bf70112012d4563170db171db4/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/e76478bf70112012d4563170db171db4/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/05fdd7320b689b0f588cc353d67746f9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/05fdd7320b689b0f588cc353d67746f9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a525d8d8fcd3bc1d19680789526cfec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a525d8d8fcd3bc1d19680789526cfec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/58224127ae9760f8e1f5fb405cd47539/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/58224127ae9760f8e1f5fb405cd47539/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b256fdd9a0f4d0e56cb7b72d09215aa8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/b256fdd9a0f4d0e56cb7b72d09215aa8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6ddafb5c69de620b67d5eb591676119f/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/6ddafb5c69de620b67d5eb591676119f/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ee0e7e1352621777a0973a40baf7c500/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/ee0e7e1352621777a0973a40baf7c500/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c4c056daa125f42ad9379b9139bf5ff4/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c4c056daa125f42ad9379b9139bf5ff4/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/sarvesh.rajadhyaksha/Documents/GitHub/usbPortDetection/USBDetectionApp/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/f6271a2bea491e87ad8153945b8d7eb3/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/a30e1fe6c4ed5ace2aadb0cb60127282/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.example.usbdetection.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.usbdetection.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/2e37c0ed8bc86c66b0dc0e6a1f68ae10/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/13cd906907703c7fab33908b4b220659/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarvesh.rajadhyaksha/.gradle/caches/8.10/transforms/c64506ac2c129f2f1eec1177c0f78691/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

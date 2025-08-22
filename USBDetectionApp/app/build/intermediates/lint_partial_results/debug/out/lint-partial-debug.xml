@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.1.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.usbdetection.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.drawable.ic_launcher_foreground"
+            file="${:app*debug*sourceProvider*0*resDir*0}/drawable/ic_launcher_foreground.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="10"
+            endColumn="10"
+            endOffset="958"/>
+        <location id="R.string.no_usb_devices"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="6"
+            column="13"
+            startOffset="236"
+            endLine="6"
+            endColumn="34"
+            endOffset="257"/>
+        <entry
+            name="model"
+            string="color[ic_launcher_background(D)],drawable[ic_launcher_foreground(D),ic_launcher(U)],id[tvPortStatus(U),btnCheckPorts(U)],layout[activity_main(U)],string[no_usb_devices(D),app_name(U),usb_attached(D),usb_detached(D)],style[Theme_AppCompat_Light_DarkActionBar(R),AppTheme(U)],xml[device_filter(U)];b^a;;;"/>
+        <location id="R.string.usb_attached"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="4"
+            column="13"
+            startOffset="114"
+            endLine="4"
+            endColumn="32"
+            endOffset="133"/>
+        <location id="R.color.ic_launcher_background"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="8"
+            column="12"
+            startOffset="308"
+            endLine="8"
+            endColumn="41"
+            endOffset="337"/>
+        <location id="R.string.usb_detached"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="5"
+            column="13"
+            startOffset="175"
+            endLine="5"
+            endColumn="32"
+            endOffset="194"/>
+    </map>
+
+</incidents>
